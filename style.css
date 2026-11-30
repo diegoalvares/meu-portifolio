@@ -568,3 +568,104 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+
+/* =========================
+   CONTATO COMERCIAL
+========================= */
+
+.contato-container {
+    max-width: 1150px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    text-align: left;
+}
+
+.contato-texto h2 {
+    font-size: clamp(32px, 4vw, 46px);
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.contato-texto > p:not(.subtitulo) {
+    color: var(--texto);
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+.formulario {
+    background: var(--fundo-claro);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 14px;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formulario h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.formulario label {
+    color: var(--texto);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+    width: 100%;
+    padding: 14px;
+    background: var(--fundo);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 7px;
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.formulario textarea {
+    resize: vertical;
+}
+
+.formulario input:focus,
+.formulario select:focus,
+.formulario textarea:focus {
+    outline: 2px solid var(--azul);
+    border-color: transparent;
+}
+
+.formulario input::placeholder,
+.formulario textarea::placeholder {
+    color: #8996aa;
+}
+
+.formulario select option {
+    background: var(--fundo);
+    color: white;
+}
+
+.formulario button {
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+@media (max-width: 768px) {
+    .contato-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .formulario {
+        padding: 24px;
+    }
+}

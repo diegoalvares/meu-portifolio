@@ -311,24 +311,81 @@
 
         </section>
 
+        
         <section id="contato" class="contato">
-            <p class="subtitulo">VAMOS CONVERSAR?</p>
 
-            <h2>Seu próximo projeto começa aqui.</h2>
+            <div class="contato-container">
 
-            <p>
-                Tem uma ideia ou precisa de um site para seu
-                negócio? Vamos conversar.
-            </p>
+                <div class="contato-texto">
+                    <p class="subtitulo">VAMOS CONVERSAR?</p>
 
-            <a href="https://wa.me/81979122333"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="botao">
-                Falar comigo pelo WhatsApp
-            </a>
+                    <h2>Tem um projeto em mente?</h2>
+
+                    <p>
+                        Vamos conversar sobre sua ideia e descobrir
+                        como podemos transformá-la em uma experiência
+                        digital profissional.
+                    </p>
+
+                    <a
+                        href="https://wa.me/5581979122333"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="botao"
+                    >
+                        Conversar pelo WhatsApp
+                    </a>
+                </div>
+
+                <form class="formulario" id="formulario-contato">
+
+                    <h3>Conte um pouco sobre seu projeto</h3>
+
+                    <label for="nome">Seu nome</label>
+                    <input
+                        type="text"
+                        id="nome"
+                        name="nome"
+                        placeholder="Digite seu nome"
+                        required
+                    >
+
+                    <label for="email">Seu e-mail</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="seuemail@exemplo.com"
+                        required
+                    >
+
+                    <label for="tipo-projeto">Qual serviço procura?</label>
+                    <select id="tipo-projeto" name="tipo-projeto" required>
+                        <option value="">Selecione uma opção</option>
+                        <option value="Site institucional">Site institucional</option>
+                        <option value="Landing page">Landing page</option>
+                        <option value="Site comercial">Site comercial</option>
+                        <option value="Outro projeto">Outro projeto</option>
+                    </select>
+
+                    <label for="mensagem">Conte sobre sua ideia</label>
+                    <textarea
+                        id="mensagem"
+                        name="mensagem"
+                        rows="4"
+                        placeholder="Descreva brevemente o que você precisa..."
+                        required
+                    ></textarea>
+
+                    <button type="submit" class="botao">
+                        Enviar solicitação
+                    </button>
+
+                </form>
+
+            </div>
+
         </section>
-
     </main>
 
     <footer>

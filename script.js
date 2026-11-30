@@ -43,3 +43,36 @@ linksMenu.forEach((link) => {
 const anoAtual = document.getElementById("ano");
 
 anoAtual.textContent = new Date().getFullYear();
+
+
+// ===============================
+// FORMULÁRIO DE CONTATO
+// ===============================
+
+const formulario = document.getElementById("formulario-contato");
+
+formulario.addEventListener("submit", (evento) => {
+    evento.preventDefault();
+
+    const nome = document.getElementById("nome").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const projeto = document.getElementById("tipo-projeto").value;
+    const mensagem = document.getElementById("mensagem").value.trim();
+
+    const telefone = "5581979122333"; // Substitua pelo seu número de telefone com o código do país e DDD
+
+    const texto = `
+Olá, Diego! Gostaria de solicitar um orçamento.
+
+Nome: ${nome}
+E-mail: ${email}
+Serviço: ${projeto}
+
+Sobre meu projeto:
+${mensagem}
+    `;
+
+    const url = `https://wa.me/${telefone}?text=${encodeURIComponent(texto)}`;
+
+    window.open(url, "_blank");
+});

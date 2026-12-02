@@ -361,7 +361,8 @@ footer {
     }
 
     .projeto img {
-        height: 230px;
+        max-height: 200px;
+        object-fit: fill;
     }
 }
 

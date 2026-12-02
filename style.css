@@ -198,15 +198,27 @@ section {
 }
 
 .projeto-imagem {
+    width: 100%;
+    aspect-ratio: 16 / 9;
     overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #101b32;
 }
 
 .projeto img {
     width: 100%;
-    height: 270px;
-    object-fit: cover;
+    height: 95%;
+    object-fit: fill;
     display: block;
     transition: 0.4s;
+    margin-top: -45px;
+    margin-bottom: -35px;
+}
+
+.projeto:hover img {
+    transform: scale(1.02);
 }
 
 .projeto:hover img {
@@ -358,11 +370,6 @@ footer {
 
     .cards {
         grid-template-columns: 1fr;
-    }
-
-    .projeto img {
-        max-height: 200px;
-        object-fit: fill;
     }
 }
 
@@ -669,6 +676,10 @@ footer {
     .formulario {
         padding: 24px;
     }
+
+    .projeto img {
+    margin-top: -45px;
+}
 }
 
 .foto-perfil {
@@ -682,3 +693,4 @@ footer {
     border: 2px solid rgba(143, 181, 255, 0.25);
     box-shadow: 0 15px 45px rgba(0, 0, 0, 0.3);
 }
+
